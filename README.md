@@ -1,4 +1,4 @@
-# whoami
+# Who Am I
 
 Personal website hosted on [Cloudflare](https://www.cloudflare.com/).
 
