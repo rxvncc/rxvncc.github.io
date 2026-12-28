@@ -3,9 +3,11 @@
   "version": "0.0.1",
   "private": true,
   "scripts": {
-    "dev": "wrangler dev"
+    "dev": "wrangler dev",
+    "fmt": "prettier --write ."
   },
   "devDependencies": {
+    "prettier": "3.10.3",
     "wrangler": "^4.173.1"
   },
   "allowScripts": {
