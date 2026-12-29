@@ -1,0 +1,135 @@
+@font-face {
+  font-family: "Noto Serif";
+  src: url("fonts/noto-serif-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: "Noto Serif";
+  src: url("fonts/noto-serif-latin-400-italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: block;
+}
+@font-face {
+  font-family: "Noto Serif";
+  src: url("fonts/noto-serif-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: block;
+}
+:root {
+  --paper: #ffffff;
+  --ink: #333333;
+  --muted: #606060;
+  --rule: #c4c4c4;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #121212;
+    --ink: #f2f2f2;
+    --muted: #c4c4c4;
+    --rule: #606060;
+  }
+}
+
+::selection {
+  color: var(--paper);
+  background: var(--ink);
+}
+
+/* Blank until the fonts load. */
+.loading body {
+  visibility: hidden;
+}
+
+body {
+  background: var(--paper);
+  max-width: 39rem;
+  margin: 0 auto;
+  padding: clamp(2.5rem, 7vw, 5rem) 6vw;
+  color: var(--ink);
+  font:
+    clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem) / 1.65 "Noto Serif",
+    serif;
+}
+p {
+  margin: 0;
+  text-wrap: pretty;
+}
+main > p,
+address {
+  margin-bottom: 1em;
+}
+
+header,
+header p {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+header {
+  margin-bottom: 1.65em;
+}
+h1 {
+  margin: 0;
+  font-size: 1.9em;
+  line-height: 1.2;
+  letter-spacing: -0.035em;
+}
+header p {
+  color: var(--muted);
+  font:
+    italic 0.875em/1.5 "Noto Serif",
+    serif;
+}
+header p::before {
+  content: "";
+  width: 0.5em;
+  height: 0.5em;
+  border-radius: 50%;
+  background: currentColor;
+}
+@media (max-width: 30rem) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.35rem;
+  }
+  header p {
+    gap: 0.8rem;
+  }
+}
+
+address {
+  font-style: normal;
+}
+a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+a:hover {
+  text-decoration-thickness: 2px;
+}
+a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+footer {
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: 0.875em;
+}
+h2 {
+  margin: 0 0 0.35em;
+  color: var(--ink);
+  font:
+    italic 1.1em/1.4 "Noto Serif",
+    serif;
+}
