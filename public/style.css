@@ -126,6 +126,9 @@ footer {
   color: var(--muted);
   font-size: 0.875em;
 }
+footer p + p {
+  margin-top: 0.75em;
+}
 h2 {
   margin: 0 0 0.35em;
   color: var(--ink);
