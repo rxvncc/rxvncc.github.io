@@ -130,12 +130,12 @@ footer {
   font-size: 0.875em;
 }
 footer p + p {
-  margin-top: 0.75em;
+  margin-top: 0.6em;
 }
 h2 {
-  margin: 0 0 0.35em;
+  margin: 0 0 0.4em;
   color: var(--ink);
   font:
-    italic 1.1em/1.4 "Noto Serif",
+    italic 1.2em/1.4 "Noto Serif",
     serif;
 }
