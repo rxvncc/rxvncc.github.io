@@ -103,9 +103,6 @@ header p::before {
 }
 
 address {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5em 1em;
   font-style: normal;
 }
 a {
