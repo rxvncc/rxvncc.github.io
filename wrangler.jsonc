@@ -2,7 +2,6 @@
   "$schema": "./node_modules/wrangler/config-schema.json",
   "compatibility_date": "2026-12-08",
   "name": "whoami",
-  "main": "worker.js",
   "assets": {
     "directory": "./public",
   },
